@@ -1,0 +1,414 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F8F7F5;
+}
+
+.itens {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.itens a {
+    text-decoration: none;
+    color: black;
+}
+
+.logo {
+    height: 120px;
+}
+
+.botao {
+    background-color: #BE5A05;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.hero {
+    display: flex;
+    width: 100%;
+    height: 90vh;
+    background-image: url("assets/capa.jpeg");
+    background-repeat: no-repeat;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero h1 {
+    color: white;
+    font-size: 4rem;
+    text-align: center;
+}
+
+.texto-laranja {
+    color: #BE5A05;
+}
+
+.hero p {
+    color: white;
+}
+
+.container-busca {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.busca {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.campo-busca {
+    width: 480px;
+    padding: 20px 14px 20px 42px;
+    border: none;
+    border-radius: 8px;
+    background-image: url("assets/lupa.png");
+    background-repeat: no-repeat;
+    background-size: 18px;
+    background-position: 14px center; /* ver como funciona depois */
+}
+
+.botao-busca {
+    background-color: #BE5A05;
+    border: none;
+    color: white;
+    padding: 14px 20px;
+    border-radius: 8px;
+}
+
+.livros-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+
+.livros {
+    background-color: #F8F7F5;
+    padding: 40px;
+}
+
+.livro {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: 200px;
+    height: 410px;
+    align-items: start;
+}
+
+.livro img {
+    width: 200px;
+    height: 300px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 10px;
+    align-self: center;
+}
+
+.livro button {
+    align-self: center;
+}
+
+.livro-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-height: 60px;
+}
+
+.livro h3 {
+    text-align: left;
+    align-self: start;
+    font-size: 16px;
+}
+
+.livro-info p {
+    text-align: left;
+    align-self: start;
+    font-size: 14px;
+    color: gray
+}
+
+.livro button {
+    padding: 10px 80px;
+    border-radius: 8px;
+    border: none;
+    font-weight: bold;
+    background-color: rgb(248, 238, 232);
+    color: #BE5A05;
+    margin-top: 10px;
+}
+
+.livros-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.livros-topo h2 {
+    font-size: 22px;
+}
+
+.ver-todos {
+    color: #BE5A05;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.eventos {
+    background-color: #F7EDEB;
+    padding: 60px 40px;
+}
+
+.eventos-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;   
+}
+
+.eventos-label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #BE5A05;
+}
+
+.eventos-topo h2 {
+    font-size: 22px;
+    margin-top: 4px;
+}
+
+.eventos-topo button {
+    background-color: white;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+}
+
+.eventos-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.evento {
+    background: white;
+    padding: 22px;
+    border-radius: 8px;
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.evento-topo {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.evento-data {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #F7EEE7;
+    color: #BE5A05;
+    border-radius: 8px;
+    padding: 12px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.evento-data .dia {
+    font-size: 16px;
+}
+
+.evento-data .mes {
+    font-size: 12px;
+}
+
+.evento-topo img {
+    width: 24px;
+    height: 24px;
+    align-self: start;
+}
+
+.evento p {
+    font-size: 14px;
+    color: gray;
+}
+
+.evento a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #BE5A05;
+    margin-top: 12px;
+}
+
+.servicos {
+    background-color: #F8F7F5;
+    padding: 80px;
+}
+
+.servicos-cabecalho {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.servicos-cabecalho h2 {
+    font-size: 30px;
+}
+
+.servicos-cabecalho p {
+    font-size: 18px;
+    color: gray;
+    margin-top: 12px;
+    text-align: center;
+}
+
+.servicos-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
+
+.servico {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+    margin-top: 40px;
+}
+
+.servico img {
+    width: 24px;
+    height: 24px;
+    padding: 15px;
+    background-color: #BE5A05;
+    border-radius: 50%;
+}
+
+.servico p {
+    font-size: 14px;
+    color: gray;
+}
+
+.sobre {
+    background-color: #22180F;
+    color: white;
+    padding: 70px;
+}
+
+.sobre-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.sobre-coluna {
+    width: 220px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sobre-coluna h3 {
+    color: white;
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+
+.sobre-logo {
+    width: 160px;
+    margin-top: -30px;
+}
+
+.sobre-coluna p {
+    font-size: 12px;
+    color: gray;
+    margin-bottom: 10px;
+}
+
+.sobre-socials {
+    margin-top: 15px;
+    display: flex;
+    gap: 10px;
+}
+
+.sobre-socials img {
+    width: 30px;
+    height: 30px;
+    padding: 6px;
+    border-radius: 50%;
+}
+
+.contato-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.contato-item img {
+    width: 20px;
+    height: 20px;
+    margin-top: -11px;
+}
+
+.contato-item p {
+    color: gray;
+}
+
+.horario {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    margin-bottom: 10px;
+}
+
+.hora {
+    color: white;
+}
+
+.sobre hr {
+    width: 100%;
+    border: none;
+    border-top: 1px solid #333333;
+    margin: 40px 0 20px;
+}
+
+.sobre-footer {
+    width: 100%;
+    text-align: center;
+}
+
+.sobre-footer p {
+    color: gray;
+    font-size: 13px;
+}

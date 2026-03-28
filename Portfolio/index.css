@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    line-height: 1.5;
+}
+
+.cabecalho {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #F8F7F5;
+    padding: 15px 0;
+}
+
+.cabecalho h1 {
+    font-size: 24px;
+    color: #BE5A05;
+}
+
+.itens a {
+    text-decoration: none;
+    color: black;
+    margin: 0 10px;
+}
+
+.secao {
+    padding: 60px 40px;
+}
+
+.secao-topo h2 {
+    font-size: 28px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+#sobre {
+    background-color: #FFF8E1;
+}
+
+.sobre-conteudo p {
+    max-width: 700px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 16px;
+    color: #333;
+}
+
+#formacao {
+    background-color: #E8F5E9;
+}
+
+.formacao-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.formacao-item h3 {
+    font-size: 18px;
+    color: #BE5A05;
+    margin-bottom: 5px;
+}
+
+.formacao-item p {
+    font-size: 14px;
+    color: gray;
+}
+
+#experiencia {
+    background-color: #E3F2FD;
+}
+
+.experiencia-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.experiencia-item h3 {
+    font-size: 18px;
+    color: #BE5A05;
+    margin-bottom: 5px;
+}
+
+.experiencia-item p {
+    font-size: 14px;
+    color: gray;
+}
+
+#habilidades {
+    background-color: #FFF3E0;
+}
+
+.habilidades-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 15px;
+}
+
+.habilidade {
+    background-color: #BE5A05;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+#projetos {
+    background-color: #F1F8E9;
+}
+
+.projetos-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: nowrap;
+    gap: 25px;
+}
+
+.projeto {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    width: 250px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.projeto h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+    color: #BE5A05;
+}
+
+.projeto img {
+    width: 100%;
+    height: 140px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}
+
+.projeto p {
+    font-size: 14px;
+    color: gray;
+}
+
+#contato {
+    background-color: #E0F7FA;
+    text-align: center;
+}
+
+.contato-container a {
+    display: inline-block;
+    margin: 8px 0;
+    text-decoration: none;
+    color: #BE5A05;
+    font-weight: bold;
+    font-size: 16px;
+}
